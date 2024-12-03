@@ -1,4 +1,5 @@
 ```mermaid
+%%{init: {'theme': 'default', 'themeVariables': {'sequenceWidth': 1500}}}%%
 sequenceDiagram
     participant Main
     participant Timer
@@ -9,10 +10,9 @@ sequenceDiagram
     Main->>Timer: init_TIM15()
     Main->>Ultrasonic Sensor: start_trigger()
 
-    
     rect rgb(191, 223, 255)
     Note over Timer: Interrupt Service Routine
-    
+
     Timer->>Timer: stop_trigger()
     Timer->>Timer: capture_start()
     Timer->>Timer: capture_stop()
